@@ -228,7 +228,12 @@ class LicenseTest(unittest.TestCase):
         self.assertIn("MIT License", text)
         self.assertIn("2026", text)
         self.assertIn("HeIIoAgain", text)
-        self.assertIn("vendor/csmarapi/", text)
+
+    def test_third_party_scope_is_disclosed(self) -> None:
+        """LICENSE 保持纯 MIT 文本（GitHub 才认得出 MIT），范围声明放 NOTICE 里。"""
+        self.assertIn("vendor/csmarapi/", read("NOTICE"))
+        self.assertNotIn("vendor/", read("LICENSE"))
+        self.assertIn("vendor/csmarapi/", read("README.md"))
 
 
 class CiTest(unittest.TestCase):

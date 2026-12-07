@@ -14,6 +14,11 @@ updates:
     groups:
       python-deps:
         patterns: ["*"]
+    ignore:
+      # pandas 3 只支持 Python 3.11+，而 CI 矩阵要覆盖 3.10；
+      # 大版本 PR 在 py3.10 上必然装不上，故只接受 minor/patch。
+      - dependency-name: "pandas"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: "/"

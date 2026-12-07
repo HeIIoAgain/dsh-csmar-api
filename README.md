@@ -231,5 +231,4 @@ docs/DETAIL.md                               插件页面里的详细说明
 
 - 先看 `skills/csmar-data/references/limits-and-errors.md`：账号已下线、表名不存在、空结果、中文乱码都在里面；
 - 再跑 `doctor.py --deep`，多数问题它会直接指出来；
-- 仍然卡住就开 issue，附上打码后的体检输出（[issue 模板](.github/ISSUE_TEMPLATE/bug_report.yml) 里有说明）；
-- 安全问题请按 [SECURITY.md](SECURITY.md) 私下报告，不要开 public issue。
+- 账号、权限、限流、数据口径这类问题由 CSMAR 与所在机构的订阅决定，不在本仓库范围内。

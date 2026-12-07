@@ -1,0 +1,19 @@
+# NOTICE
+
+本仓库包含两类代码，许可范围不同：
+
+| 路径 | 内容 | 许可 |
+|---|---|---|
+| `index.js`、`skills/`、`docs/`、`tests/`、`locale/`、`cordis.patch.yml` | 插件与技能代码（本仓库作者编写） | MIT，见 `LICENSE` |
+| `vendor/csmarapi/` | CSMAR-PYTHON SDK 1.0.2 副本（第三方） | 归深圳希施玛数据科技有限公司所有，**不在 MIT 范围内** |
+
+## vendor/csmarapi/
+
+- 来源：`https://data.csmar.com/static/packages/domestic/Python/csmarapi.rar`（官方静态地址，无需登录）
+- 版本：1.0.2（`config.ini` 的 `conf.version`）
+- 归档 SHA-256：`BC03F77F7F853A02EC2A279B6D8EF8059D459D72791BB7918919CB51F4E15271`（32,160 字节）
+- 本副本的 5 个文件与上述归档解压结果逐字节一致，可在本地复算核对
+- 详情与下架方式见 `vendor/NOTICE.md`
+
+该目录不含账号、密码、token 或许可文件；数据权限始终由使用者自己的账号在服务端校验。
+如果厂商提出异议，删除 `vendor/` 即可，插件会自动退回「使用者自备 SDK」模式，功能不受影响。

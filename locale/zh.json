@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CSMAR 数据取数",
+    "description": "用国泰安官方 Python SDK 取 CSMAR 数据：安装 SDK、环境体检、自动分页取数，并按 30 分钟规则做本地缓存。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,5 @@
+# dsh-csmar bundle：注册包内的 skills/csmar-data/SKILL.md 到 ctx.skills。
+# 本 bundle 只有 Host 侧，无 UI、无依赖、无构建步骤。
+- insert:
+    - id: dsh-csmar
+      name: dsh-csmar

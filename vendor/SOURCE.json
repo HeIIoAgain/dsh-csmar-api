@@ -1,0 +1,8 @@
+{
+  "url": "https://data.csmar.com/static/packages/domestic/Python/csmarapi.rar",
+  "version": "1.0.2",
+  "sha256": "BC03F77F7F853A02EC2A279B6D8EF8059D459D72791BB7918919CB51F4E15271",
+  "bytes": 32160,
+  "checked_at": "2026-12-07",
+  "note": "官方静态目录，无需登录。sha256 只用来校验内置副本的来源，不作为'有没有新版'的判断依据——厂商不发版本公告，取数失败时才更新。"
+}

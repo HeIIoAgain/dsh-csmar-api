@@ -1,0 +1,44 @@
+# 凭证与运行时状态（~/.csmar 的镜像位置，绝不入库）
+token.txt
+.csmar/
+state/
+*.token
+.env
+.env.*
+!.env.example
+
+# 取数产物
+*.csv
+*.xlsx
+csmar_*.json
+!tests/fixtures/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 编辑器 / 操作系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

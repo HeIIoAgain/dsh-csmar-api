@@ -1,0 +1,53 @@
+---
+name: Feature request
+description: 想要新的取数能力、新的表速查，或更好的报错
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先说清「现在怎么做、卡在哪」，比直接给方案更有用。
+        本仓库的边界见 README「边界」一节：不分发数据、不代登录、不绕过权限。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你现在的做法与卡点
+      placeholder: |
+        现在：每季度手工跑 4 条 query.py pull，再自己拼成一个面板。
+        卡点：条件写错时返回空 DataFrame，看不出是条件错还是没订阅。
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望的形态
+      description: 命令行长什么样、输入输出是什么
+      placeholder: |
+        query.py pull 支持 --max-pages 0 表示不限页数；
+        空结果时把命中的 table/cond/start/end 回显出来。
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 影响范围
+      options:
+        - 只是脚本/CLI 的体验
+        - 涉及分页或缓存的行为变化
+        - 涉及插件安装 / SDK 安装
+        - 涉及文档与速查表
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: 确认
+      options:
+        - label: 这个需求不需要引入新的第三方依赖
+          required: true
+        - label: 这个需求不涉及分享账号、token 或绕过数据权限
+          required: true

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CSMAR data",
+    "description": "Pull CSMAR (Guotai'an) tables with the official Python SDK: install, health-check, paged queries and a local 30-minute cache.",
+    "detail": "docs/DETAIL.md"
+  }
+}

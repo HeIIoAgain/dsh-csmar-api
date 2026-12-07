@@ -1,8 +1,2 @@
 blank_issues_enabled: false
-contact_links:
-  - name: 使用问题 / 取数报错
-    url: https://github.com/HeIIoAgain/dsh-csmar-api/blob/main/skills/csmar-data/references/limits-and-errors.md
-    about: 先查「限制与错误」对照表，覆盖账号已下线、表名不存在、空结果等常见情况
-  - name: 安全问题
-    url: https://github.com/HeIIoAgain/dsh-csmar-api/security/policy
-    about: 请不要开 public issue，按 SECURITY.md 的方式私下报告
+

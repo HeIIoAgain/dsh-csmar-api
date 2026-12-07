@@ -28,16 +28,6 @@
 3. **技能会执行你给的查询条件**：`condition` 原样交给厂商 SDK，注入风险由服务端承担；
    本仓库不做 SQL 解析，也不包装条件。
 
-## 报告漏洞
-
-请不要开 public issue。可以通过以下任一方式私下提交：
-
-- GitHub 上对该仓库发起 [Private vulnerability report](https://github.com/HeIIoAgain/dsh-csmar-api/security/advisories/new)；
-- 或在仓库 Discussions / issue 里只写「有安全问题，需要私下沟通」，不写细节。
-
-请提供：影响版本（`package.json` 的 `version` 或 commit）、复现步骤、影响面（是否泄露凭证 / 是否能任意读写）、
-以及你能接受的公开时间。
-
 ## 账号侧问题
 
 厂商 SDK 本身的问题（登录、权限、限流、数据口径）请找 CSMAR 客户经理或学校图书馆；

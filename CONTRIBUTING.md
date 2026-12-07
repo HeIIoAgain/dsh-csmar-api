@@ -71,5 +71,4 @@ chore: 升级 CI 里的 actions/setup-python
 ## 报告问题
 
 - 取数报错请附 `python skills/csmar-data/scripts/doctor.py --deep` 的输出（**先把账号、密码、token 打码**）；
-- 插件加载问题请附 DSH 版本、Node 版本与报错栈；
-- 安全问题请走 [SECURITY.md](SECURITY.md)，不要开 public issue。
+- 插件加载问题请附 DSH 版本、Node 版本与报错栈。

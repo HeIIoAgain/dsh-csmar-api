@@ -26,7 +26,7 @@
 - **`skills/csmar-data/references/`**：接口参考、限制与错误对照、常用表名与字段。
 - **工程化**：中文/英文 README、MIT LICENSE、NOTICE（说明第三方代码范围）、
   贡献指南、安全策略、CHANGELOG、`.editorconfig`、`.gitignore`（挡 `token.txt`、`.csmar/`、取数产物）、
-  CI（Python 3.10/3.11/3.12 + Node 20/22）、dependabot、issue/PR 模板。
+  CI（Python 3.10/3.11/3.12 + Node 20/22）、dependabot、GitHub 协作模板。
 - **测试**：离线单元测试覆盖分页拼接、缓存过期、列解析、SDK 安装解包、技能文件引用完整性，
   以及 Node 侧插件契约（注册的 provider 能否列出并读取 `csmar-data`）。
 

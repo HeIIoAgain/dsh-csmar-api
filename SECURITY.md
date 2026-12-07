@@ -14,8 +14,8 @@
 ## 账号与凭证的处理约定
 
 - 账号只经环境变量 `CSMAR_USER` / `CSMAR_PWD` 传入，不落盘、不回显、不写进命令行历史以外的地方；
-- `token.txt` 等同密码：3 行（token / lang / belong），不要打印、不要截图、不要贴进 issue；
-- 提 issue 时请先把 `doctor.py --deep` 输出里的账号、token 打码。
+- `token.txt` 等同密码：3 行（token / lang / belong），不要打印、不要截图；
+- 需要把 `doctor.py --deep` 的输出发给别人时，先把账号、token 打码。
 
 ## 已知的取舍（不是漏洞，但需要你知道）
 

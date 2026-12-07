@@ -245,5 +245,5 @@ If your institution does not allow redistributing that SDK, delete `vendor/` —
 - Check `skills/csmar-data/references/limits-and-errors.md` first: logged out, table not found, empty result,
   mojibake are all covered there.
 - Then run `doctor.py --deep`; it names most problems directly.
-- Account, permission, rate-limit and data-definition issues are decided by CSMAR and your institution's
+- Account, permission, rate-limit and data-definition problems are decided by CSMAR and your institution's
   subscription; they are out of scope for this repository.
